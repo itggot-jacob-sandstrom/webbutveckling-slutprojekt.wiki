@@ -1,4 +1,3 @@
-
 ##
 *
 ### Vad har jag gjort?
@@ -7,6 +6,14 @@
 *
 ### Vad hade jag för problem?
 *
+
+## 2019-04-11
+### Vad har jag gjort?
+* Skissat olika designs för min sida
+### Vad ska jag göra?
+* Göra klart skisser och börja med sidan
+### Vad hade jag för problem?
+* inga
 
 ## 2019-04-04
 ### Vad har jag gjort?
