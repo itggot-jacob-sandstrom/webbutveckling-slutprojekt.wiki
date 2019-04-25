@@ -1,11 +1,18 @@
 ##
-*
 ### Vad har jag gjort?
 *
 ### Vad ska jag göra?
 *
 ### Vad hade jag för problem?
 *
+
+## 2019-04-25
+### Vad har jag gjort?
+* Jag har börjat skapa min sida. Jag har skapat en menyknapp som med hjälp av posiiton fixed, alltid sitter 10 px från uppe högra hörnet. Jag har även skapat min förstasida förutom bilder, en fungerande meny och javascript. Index sidan består av fyra element som innehåller text centrerad med hjälp av display flex. De innehåller även pilar som man senare kommer att klicka på för att gå upp eller ner på sidan då elementen täcker 100 vh.
+### Vad ska jag göra?
+* Jag ska fortsätta med min andra sida samt skapa min meny och min javascript för navigering i index.
+### Vad hade jag för problem?
+* Jag försökte byta till slim vilket inte var en bra idé eftersom det inte fungerar med stasis och det inte finns tid att fatta hur det fungera.
 
 ## 2019-04-11
 ### Vad har jag gjort?
