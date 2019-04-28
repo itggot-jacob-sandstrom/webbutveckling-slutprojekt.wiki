@@ -6,7 +6,7 @@
 ### Vad hade jag för problem?
 *
 
-##
+## 2019-04-28
 ### Vad har jag gjort?
 * skrivit javascripten för navigering på index sidan. Den fungerar genom att man trycker på en pil nedåt eller uppåt för att aktivera var sin funktion, den ena ökar current position med 1 vilket och scrollar sedan till current position vilket innebär att man scrollar nedåt. Den andra gör omvänt. 
 ### Vad ska jag göra?
