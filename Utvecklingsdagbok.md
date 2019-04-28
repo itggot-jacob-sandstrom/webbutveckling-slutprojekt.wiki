@@ -1,10 +1,18 @@
 ##
 ### Vad har jag gjort?
-*
+* 
 ### Vad ska jag göra?
 *
 ### Vad hade jag för problem?
 *
+
+##
+### Vad har jag gjort?
+* skrivit javascripten för navigering på index sidan. Den fungerar genom att man trycker på en pil nedåt eller uppåt för att aktivera var sin funktion, den ena ökar current position med 1 vilket och scrollar sedan till current position vilket innebär att man scrollar nedåt. Den andra gör omvänt. 
+### Vad ska jag göra?
+* Jag ska fortsätta med min andra sida samt skapa min meny
+### Vad hade jag för problem?
+* När jag tryckte på pilarna tryckte jag även i en länk vilket gjorde att pilarna inte fungerade, detta berodde på att pilarna låg i en länk i alla element förutom första. Jag fixade detta genom att lägga länken och pilarna separat i en div. Ett problem som jag inte löst ännu är att javascript är skit och att, om man refreshar sidan så sätts current position till 0 men man hamnar inte på toppen av sidan utan är kvar där man är vilket förstör hela sidan då det inte längre fungerar att navigera i vissa fall.
 
 ## 2019-04-25
 ### Vad har jag gjort?
