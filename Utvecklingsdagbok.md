@@ -6,6 +6,14 @@
 ### Vad hade jag för problem?
 *
 
+## 2019-05-02
+### Vad har jag gjort?
+* Jag har skapat min layout för mina bildsidor samt att göra så att min Javascript fungerar som den ska. Javascripten fick jag att fungera genom att räkna ut var jag är på sidan med window.scrollY och sätta current position utifrån det. 
+### Vad ska jag göra?
+* Jag ska fortsätta skapa resten av sidorna utifrån min skiss.
+### Vad hade jag för problem?
+* Jag hade problem med att skapa ett dynamiskt antal rader i mitt grid, detta löste jag genom att ta bort grid-template-rows: ; och genom att sätta en höjd på elementen istället för på raderna.
+
 ## 2019-04-28
 ### Vad har jag gjort?
 * skrivit javascripten för navigering på index sidan. Den fungerar genom att man trycker på en pil nedåt eller uppåt för att aktivera var sin funktion, den ena ökar current position med 1 vilket och scrollar sedan till current position vilket innebär att man scrollar nedåt. Den andra gör omvänt. 
