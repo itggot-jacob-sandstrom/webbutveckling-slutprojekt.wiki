@@ -6,6 +6,14 @@
 ### Vad hade jag för problem?
 *
 
+## 2019-05-09
+### Vad har jag gjort?
+* Jag har skapat min shop sida som består av två lådor som innehåller en h3 en p och en låda med bilder. Lådan som innehåller bilder har position relative och bildlådorna i den har position absolute. Dessa bildlådor är positionerade med en viss offset utifrån varandra som är skriven med nth-child(n) vilket jag automatiserade med en loop i ruby som skrev ut 6 sådana selektorer. 
+### Vad ska jag göra?
+* Jag ska skapa min about sida.
+### Vad hade jag för problem?
+* Jag hade vissa problem när jag försökte göra min automatiska text skrivar grej. Det berodde dock mest på att jag missade något semikolon eller annat skrivfel, när jag löste dessa funkade den bra. 
+
 ## 2019-05-06
 ### Vad har jag gjort?
 * Jag har redigerat ett antal bilder i photoshop, några med lager och lagermaskar för att lägga ihop två bilder. Jag har lagt in dessa bilder i mitt grid och använt mediaquerys för att byta bild om skärmen är stor till en större bild. Jag har även skapat en annat grid för min desktop sida och ändrat storleken på lådorna i mitt grid på desktop för att vara bättre anpassat till den större skärmen. Jag har också skapat en animation för mina upp och ner pilar på min index sida för att göra dessa tydligare. Animaitonen består av en border som ökar och minskar i storlek från 3 px till 5 px tillbaka till 3 px. 
