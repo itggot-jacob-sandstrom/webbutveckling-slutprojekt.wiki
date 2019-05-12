@@ -6,6 +6,14 @@
 ### Vad hade jag för problem?
 *
 
+## 2019-05-12
+### Vad har jag gjort?
+* Jag har använt media queries för att ändra min layout på shop sidan så att den använder display flex med en margin för att separera bilderna som tidigare låg ovanpå varandra. Jag har också lagt till hover effekter på shop bilderna samt knapparna i menyn.
+### Vad ska jag göra?
+* Skapa min about sida.
+### Vad hade jag för problem?
+* Jag har ett problem med att min border som dyker upp när jag hovrar över en shop box puttar allt i lådan så att de ser lite dumt ut. Jag hade först bordern utanför lådan men då puttade bordern på den andra lådan vilket var sämre än att ha den på insidan med box-sizing: border-box;.
+ 
 ## 2019-05-09
 ### Vad har jag gjort?
 * Jag har skapat min shop sida som består av två lådor som innehåller en h3 en p och en låda med bilder. Lådan som innehåller bilder har position relative och bildlådorna i den har position absolute. Dessa bildlådor är positionerade med en viss offset utifrån varandra som är skriven med nth-child(n) vilket jag automatiserade med en loop i ruby som skrev ut 6 sådana selektorer. 
